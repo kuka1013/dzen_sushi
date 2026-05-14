@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Sushi Zen",
+  "description": "An elegant, modern sushi bar menu featuring premium rolls, nigiri, and traditional Japanese sets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
